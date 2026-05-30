@@ -1,0 +1,178 @@
+.ttrpg-dice-view {
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+}
+
+.ttrpg-dice-root {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+.ttrpg-dice-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ttrpg-dice-title {
+  font-weight: 700;
+  font-size: 1.05em;
+}
+
+.ttrpg-dice-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ttrpg-dice-icon-button {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  background: var(--background-secondary);
+  color: var(--text-normal);
+  cursor: pointer;
+}
+
+.ttrpg-dice-result-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 10px;
+  background: linear-gradient(
+    135deg,
+    var(--background-secondary),
+    var(--background-primary)
+  );
+}
+
+.ttrpg-dice-result-notation {
+  font-weight: 700;
+  color: var(--text-accent);
+}
+
+.ttrpg-dice-result-total {
+  margin-left: auto;
+  font-size: 1.5em;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.ttrpg-dice-result-meta {
+  font-size: 0.75em;
+  color: var(--text-muted);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 999px;
+  padding: 2px 7px;
+}
+
+.ttrpg-dice-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ttrpg-dice-input-row {
+  display: flex;
+  gap: 8px;
+}
+
+.ttrpg-dice-input {
+  flex: 1;
+  width: 100%;
+}
+
+.ttrpg-dice-roll-button {
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+.ttrpg-dice-quick-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.ttrpg-dice-quick-buttons button {
+  padding: 6px 4px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.ttrpg-dice-status {
+  min-height: 18px;
+  color: var(--text-muted);
+  font-size: 0.85em;
+}
+
+.ttrpg-dice-history {
+  flex: 0 0 auto;
+  max-height: 180px;
+  overflow-y: auto;
+  border-top: 1px solid var(--background-modifier-border);
+  padding-top: 8px;
+}
+
+.ttrpg-dice-history-title {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.ttrpg-dice-history-empty {
+  color: var(--text-muted);
+  font-size: 0.9em;
+}
+
+.ttrpg-dice-history-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 8px;
+  align-items: center;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--background-modifier-border-hover);
+}
+
+.ttrpg-dice-history-notation {
+  font-family: var(--font-monospace);
+  color: var(--text-normal);
+}
+
+.ttrpg-dice-history-total {
+  min-width: 2.2em;
+  text-align: right;
+  font-weight: 700;
+  color: var(--text-accent);
+}
+
+.ttrpg-dice-history-time {
+  color: var(--text-muted);
+  font-size: 0.8em;
+}
+
+.ttrpg-dice-settings-modal h2 {
+  margin-top: 0;
+}
+
+.ttrpg-tools-dice-global-overlay {
+  position: fixed;
+  inset: auto;
+  pointer-events: none;
+}
+
+.ttrpg-tools-dice-global-overlay canvas,
+.ttrpg-tools-dice-global-overlay .dice-box-canvas {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  pointer-events: none !important;
+}

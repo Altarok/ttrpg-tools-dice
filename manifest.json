@@ -1,0 +1,11 @@
+{
+  "id": "ttrpg-tools-dice",
+  "name": "TTRPG Tools: Dice",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Quick 3D dice roller side pane for TTRPG sessions.",
+  "author": "Your Name",
+  "authorUrl": "",
+  "fundingUrl": "",
+  "isDesktopOnly": false
+}
