@@ -1,0 +1,18 @@
+{
+  "defaultNotation": "1d20",
+  "theme": "default",
+  "themeColor": "#2e8555",
+  "scale": 5,
+  "throwForce": 5,
+  "enableShadows": true,
+  "offscreen": true,
+  "showStatusBarResult": true,
+  "keepHistory": 15,
+  "enableAudio": true,
+  "audioSurface": "felt",
+  "audioMasterVolume": 0.35,
+  "audioImpactThreshold": 0.25,
+  "audioStereoWidth": 0.45,
+  "audioShake": true,
+  "audioRollingTail": true
+}
